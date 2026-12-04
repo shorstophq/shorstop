@@ -1,10 +1,10 @@
 # shorstophq/shorstop metrics
 
-Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-03** (UTC).
+Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-04** (UTC).
 
 | Metric | Now | 7 days | 30 days |
 |---|---:|---:|---:|
-| Stars | 3 | +1 | – |
+| Stars | 3 | +0 | – |
 | Forks | 1 | +0 | – |
 | Watchers | 1 | +0 | – |
 | Release archive downloads (all releases) | 43 | +0 | – |
@@ -12,14 +12,14 @@ Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`).
 
 ## Traffic, last 14 days
 
-- Views: 53
-- Clones: 146
+- Views: 51
+- Clones: 145
 
 ## Top referrers, last 14 days
 
 | Referrer | Views | Unique visitors |
 |---|---:|---:|
-| github.com | 13 | 3 |
+| github.com | 12 | 3 |
 | com.reddit.frontpage | 1 | 1 |
 | org.telegram.messenger | 1 | 1 |
 | pkg.go.dev | 1 | 1 |
