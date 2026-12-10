@@ -1,6 +1,6 @@
 # shorstophq/shorstop metrics
 
-Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-09** (UTC).
+Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-10** (UTC).
 
 | Metric | Now | 7 days | 30 days |
 |---|---:|---:|---:|
@@ -13,7 +13,7 @@ Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`).
 ## Traffic, last 14 days
 
 - Views: 41
-- Clones: 126
+- Clones: 104
 
 ## Top referrers, last 14 days
 
