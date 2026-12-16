@@ -12,13 +12,13 @@ Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`).
 
 ## Traffic, last 14 days
 
-- Views: 7
-- Clones: 105
+- Views: 8
+- Clones: 145
 
 ## Top referrers, last 14 days
 
 | Referrer | Views | Unique visitors |
 |---|---:|---:|
-| github.com | 8 | 2 |
+| github.com | 7 | 2 |
 
 Not measured: Docker image pulls (ghcr.io publishes no pull count) and Action installs (the Marketplace publishes none). Homebrew installs are inside the archive downloads, since the cask downloads the release archive.
