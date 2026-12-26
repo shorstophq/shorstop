@@ -1,6 +1,6 @@
 # shorstophq/shorstop metrics
 
-Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-25** (UTC).
+Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`). Latest: **2026-12-26** (UTC).
 
 | Metric | Now | 7 days | 30 days |
 |---|---:|---:|---:|
@@ -19,6 +19,6 @@ Recorded daily by `.github/workflows/metrics.yml` on `main` (`scripts/metrics`).
 
 | Referrer | Views | Unique visitors |
 |---|---:|---:|
-| github.com | 4 | 1 |
+| github.com | 3 | 1 |
 
 Not measured: Docker image pulls (ghcr.io publishes no pull count) and Action installs (the Marketplace publishes none). Homebrew installs are inside the archive downloads, since the cask downloads the release archive.
